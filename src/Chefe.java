@@ -48,5 +48,11 @@ public class Chefe extends Funcionario {
     public String toString(){
         return super.toString() + ", e possui " + funcionarios.size() + " funionários";
     }
+
+    @Override
+    public void apresentar(){
+        int idade = calcularIdade();
+        System.out.println("Olá, meu nome é " + this.getNome() + ", sou chefe do setor " + getSetor() + ", recebo R$" + getSalarioHora() + " por hora " + " e tenho " + idade);
+    }
 }
 

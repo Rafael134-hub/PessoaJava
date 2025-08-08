@@ -96,4 +96,9 @@ public class Pessoa {
     public String toString(){
         return "A pessoa chamada(o) " + nome + " nascido em " + dataNascimento + " com a altura " + altura + " com o peso " + peso + " possuindo o tipo sanguineo " + tipoSanguineo + " e vive n" + endereco;
     }
+
+    public void apresentar(){
+        int idade = calcularIdade();
+        System.out.println("Olá, meu nome é " + nome + " e tenho " + idade);
+    }
 }

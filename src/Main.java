@@ -117,5 +117,14 @@ public class Main {
         System.out.println(chefe);
         chefe.removeFuncionario(1);
         System.out.println(chefe.getFuncionarios().size());
+        pessoa2.apresentar();
+        funcionario1.apresentar();
+        chefe.apresentar();
+
+        System.out.println(funcionario1.calcularSalario(200));
+        System.out.println(funcionario1.calcularSalario(200, 20.0));
+
+        System.out.println(chefe.calcularSalario(200));
+        System.out.println(chefe.calcularSalario(200, 20.0));
     }
 }

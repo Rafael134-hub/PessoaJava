@@ -50,8 +50,18 @@ public class Funcionario extends Pessoa {
         return this.salarioHora * horasTrabalhadas;
     }
 
+    public double calcularSalario(int horasTrabalhadas, double desconto){
+        return (this.salarioHora * horasTrabalhadas) - (this.salarioHora * horasTrabalhadas * (desconto / 100.00));
+    }
+
     @Override
     public String toString(){
         return super.toString() + ", também possui o cargo " + cargo + ", trabalha no setor " + setor + " e recebe " + salarioHora + " por hora";
+    }
+
+    @Override
+    public void apresentar(){
+        int idade = calcularIdade();
+        System.out.println("Olá, meu nome é " + this.getNome() + ", sou " + cargo + " e tenho " + idade);
     }
 }
